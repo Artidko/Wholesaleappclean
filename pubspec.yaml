@@ -1,0 +1,59 @@
+name: flutter_application_2
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"   # ใช้ได้กับชุด FlutterFire รุ่นที่คุณระบุ
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ---- State management ----
+  provider: ^6.1.2
+
+  # ---- UI / Utils ----
+  cupertino_icons: ^1.0.8
+  qr_flutter: ^4.1.0
+  cached_network_image: ^3.4.1
+  intl: ^0.19.0
+
+  # ---- Local storage ----
+  shared_preferences: ^2.3.2
+
+  # ---- Firebase (รองรับ Android minSdk >= 23) ----
+  firebase_core: ^3.5.0
+  cloud_firestore: ^5.5.0
+  firebase_auth: ^5.3.1
+  firebase_storage: ^12.3.1
+
+  # ---- File / Image picking ----
+  image_picker: ^1.1.2
+  file_picker: ^8.1.2
+
+  # ---- GPS / Permissions ----
+  geolocator: ^11.1.0
+  permission_handler: ^11.3.1
+
+  # ---- OpenStreetMap / Map & Routing ----
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  http: ^1.2.2
+
+  supabase_flutter: ^2.4.8
+
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    # ตรวจให้ “พาธ/นามสกุลไฟล์” ตรงกับไฟล์จริงในโปรเจกต์
+    # ถ้าไฟล์จริงชื่อ .png ให้เปลี่ยนเป็น .png
+    - assets/qr/qr_promptpay_kplus.jpg
